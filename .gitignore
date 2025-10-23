@@ -1,0 +1,33 @@
+# Ignorar ambientes virtuais
+.venv/
+venv/
+.env/
+env/
+
+# Ignorar configurações locais
+config.ini
+dbconfig.ini
+
+# Ignorar arquivos temporários e cache
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Ignorar dados locais e resultados
+*.csv
+*.xlsx
+*.pdf
+*.jpg
+*.png
+*.json
+
+# Ignorar diretórios de build ou executáveis
+dist/
+build/
+*.exe
+
+# Ignorar pastas do VSCode e do PyInstaller
+.vscode/
+.idea/
+*.spec
